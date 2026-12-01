@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Shrinal Boutique | Ethnic Wear, Kurtis & Fashion</title>
+  <meta name="description" content="Discover elegant kurtis, co-ord sets and ethnic outfits at Shrinal Boutique. Explore our latest collection and find a style you love.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://YOUR-DOMAIN.example/">
+  <link rel="stylesheet" href="style.css">
+  <meta property="og:title" content="Shrinal Boutique">
+  <meta property="og:description" content="A little style, a lot of confidence. Explore the Shrinal Boutique collection.">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#7b3f55">
+  <script type="application/ld+json">
+  {
+    "@context":"https://schema.org",
+    "@type":"ClothingStore",
+    "name":"Shrinal Boutique",
+    "description":"Online boutique featuring ethnic wear and contemporary fashion.",
+    "url":"https://YOUR-DOMAIN.example/",
+    "priceRange":"₹₹"
+  }
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="Shrinal Boutique home">Shrinal <span>Boutique</span></a>
+    <nav aria-label="Main navigation">
+      <a href="#home">Home</a><a href="#collection">Collection</a><a href="#about">About</a><a href="#contact">Contact</a>
+    </nav>
+    <button class="cart-button" id="cartButton" aria-label="View shopping bag">Bag <span id="cartCount">0</span></button>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow">THE NEW SEASON EDIT</p>
+        <h1>Wear your<br><em>kind of beautiful.</em></h1>
+        <p>Thoughtful styles for everyday moments, celebrations and everything in between.</p>
+        <a class="primary-button" href="#collection">Explore collection</a>
+      </div>
+      <div class="hero-art" role="img" aria-label="Abstract fashion-inspired illustration">
+        <div class="sun"></div><div class="fabric fabric-one"></div><div class="fabric fabric-two"></div>
+        <span>STYLE<br>YOUR<br>STORY</span>
+      </div>
+    </section>
+
+    <section class="intro" id="about">
+      <p class="eyebrow">A NOTE FROM US</p>
+      <h2>Everyday elegance, made joyful.</h2>
+      <p>Shrinal Boutique is a little corner for styles that feel like you. Browse the sample collection below, and replace these demo products with your real catalogue before publishing.</p>
+    </section>
+
+    <section class="collection" id="collection">
+      <div class="section-heading">
+        <div><p class="eyebrow">FIND YOUR FAVOURITE</p><h2>Our collection</h2></div>
+        <label class="search-wrap"><span class="sr-only">Search products</span><input id="searchInput" type="search" placeholder="Search styles…"></label>
+      </div>
+      <div class="filters" role="group" aria-label="Filter products">
+        <button class="filter active" data-filter="All">All</button>
+        <button class="filter" data-filter="Kurtis">Kurtis</button>
+        <button class="filter" data-filter="Co-ord Sets">Co-ord sets</button>
+        <button class="filter" data-filter="Dresses">Dresses</button>
+      </div>
+      <div class="product-grid" id="productGrid" aria-live="polite"></div>
+    </section>
+
+    <section class="newsletter">
+      <p class="eyebrow">A LITTLE INSPIRATION</p><h2>Good style looks good on you.</h2>
+      <p>Follow along for new arrivals, styling ideas and boutique updates.</p>
+      <a class="light-button" href="#contact">Get in touch</a>
+    </section>
+
+    <section class="contact" id="contact">
+      <div><p class="eyebrow">LET'S CONNECT</p><h2>Need help finding your style?</h2><p>Message us to ask about sizes, availability or an order.</p></div>
+      <div class="contact-card"><p><strong>Shrinal Boutique</strong></p><p>Email: hello@shrinalboutique.example</p><p>Instagram: @shrinalboutique</p><p class="small">Replace these demo contact details with your real business details.</p></div>
+    </section>
+  </main>
+
+  <footer><a class="brand" href="#home">Shrinal <span>Boutique</span></a><p>© <span id="year"></span> Shrinal Boutique. All rights reserved.</p></footer>
+  <dialog id="cartDialog"><div class="dialog-head"><h2>Your bag</h2><button id="closeCart" aria-label="Close bag">×</button></div><div id="cartItems"></div><p class="cart-total" id="cartTotal">Total: ₹0</p><p class="small">Demo shopping bag only — checkout is not connected.</p></dialog>
+  <script src="script.js"></script>
+</body>
+</html>
